@@ -29,3 +29,38 @@ Drop Point  is composed by name, description, latitude, longitude, altitude and 
 
 Drones are the responsible to deliver the packages that arrive to Logistic Center to the corresponding Drop Point.
 
+Drone is composed by model(a string not another class), plate, style url and the Logistic Center to which it belongs.
+
+Drone has a status that can be:
+
+* Delivering
+* Waiting
+
+# Package
+
+Packages are the element that has to be delivered to a Drop Point through a Drone.
+
+Package is composed by a name, Drop Point where it has to be delivered, style url and the date when the package has been delivered to Drop Point.
+
+Package has a status that can be:
+
+* Pending
+* Sending
+* Sent
+
+# Transport
+
+Transports are the representation of the act of deliver a package to Drop Point through a Drone.
+
+Transport is composed by a Package, Drone, Drop Point, the number of steps to complete the Transport calculated by the system when the it begins and the actual step of the Transport updated when Drone sends info about the position.
+
+Transport has a status that can be:
+
+* Active
+* Finished
+
+# Style Url
+
+Style url is a model that saves the path to the images used to represent the different Models on Liquid Galaxy and Maps.
+
+Style Url is composed by a name, the url of the maps and the url of the earth of the same element. Every element has two links in case that Liquid Galaxy image and Maps image
