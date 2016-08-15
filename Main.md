@@ -43,16 +43,27 @@ Actions:
 Configurations:
 
 1. Language: You can select language, at the moment English/Spanish.
+
 **KML Administration**
+
 2. Refresh: this option deletes all kml in Liquid Galaxy master(Logos not included), this kml will be refreshed.
+
 **Weather**
+
 3. Refresh Weather: Weather is updated every 15 minutes, but if you need a manual update you can use this button.
+
 **Tour**
+
 Tour is a kml that makes a 360 grade turn around the city selected. This tour have to be play/paused from here.
+
 4. Play tour: Always begin from the same place
 5. Stop tour: Stops the tour
+
 **Demonstration**
+
 6. Demonstration: Creates few packets to check the functionality of the platform and the visualization on the Liquid Galaxy.
+
 **Flying Max Altitude**
+
 7. Update flying max altitude: With this input you can change the altitude where drones will be flying on this city.
  
