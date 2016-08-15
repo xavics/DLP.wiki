@@ -14,7 +14,7 @@ In this page we found four elements:
 
 # Navigation bar
 
-![Main page with all elements](https://github.com/xavics/DLP/blob/master/wiki_assets/main_bar.png)
+![Navigation bar](https://github.com/xavics/DLP/blob/master/wiki_assets/main_bar.png)
 
 Element that links all elements in the platform. The buttons are explained from left to right.
 
@@ -35,10 +35,56 @@ Actions:
 
 # Logistic center menu
 
+Management element of the platform. Here you can View/Create/Update/Delete Logistic Centers, Drop points, Drones. Send packages and view the status of the delivers.
+
+![Main view Lc Menu](https://github.com/xavics/DLP/blob/master/wiki_assets/lc_panel.png)
+
+From here we can access to all the information of a Logistic Center or create a new one.
+
+## Logistic Center
+
+![View Logistic Center](https://github.com/xavics/DLP/blob/master/wiki_assets/lc_panel_1_view.png)
+
+This is the view of a Logistic center, here we found all the information of the Logistic Center.
+At the top there are four tabs: Logistic Center(the one selected), Drone, Drop Point, Deliveries.
+We can update and delete the Logistic center.
+Alert in case of delete, all data related with the Logistic Center will be deleted to.
+
+### Drone
+
+![View Drones](https://github.com/xavics/DLP/blob/master/wiki_assets/lc_panel_drones.png)
+
+Here you can found all the drones in the Logistic center selected.
+With the first option you can create a new drone.
+Search a drone by his id number.
+Update/Delete an existent drone.
+
+### Drop Point
+
+![View Drop points](https://github.com/xavics/DLP/blob/master/wiki_assets/lc_panel_dp.png)
+
+Here you can found all the drop points in the Logistic center selected.
+With the first option you can create a new drop point.
+Search a Drop Point by all his fields. (description, id, name...)
+Update/Delete an existent drop point.
+**You can create a new package with destination a drop point**
+
+### Delivers
+
+--photo--
+
+If there aren't any delivers you won't see anything in this tab.
+This tab shows the delivers in real time: the actual steps/total steps of a transport.
+
+## Create Logistic Center
+
+
+## Errors
+
 
 # Configuration menu
 
-![Main page with all elements](https://github.com/xavics/DLP/blob/master/wiki_assets/config_panel.png)
+![Main page with all elements](https://github.com/xavics/DLP/blob/master/wiki_assets/conf_panel.png)
 
 Configurations:
 
