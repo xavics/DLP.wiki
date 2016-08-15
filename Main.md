@@ -86,9 +86,6 @@ This is a form to create a new Logistic center.
 
 The forms are very similar between them.
 
-## Errors
-
-
 
 # Configuration menu
 
