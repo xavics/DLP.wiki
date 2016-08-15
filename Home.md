@@ -4,4 +4,5 @@
 
 # What is DLP?
 
-**DLP**(**Drone Logistics Platform**) is a project that emules a logistic distribution platform, 
+The main aim of the **DLP**(**Drone Logistics Platform**) Project is to be a platform which acts as a logistic distribution platform and the visualization of the information relative with this project in the Liquid Galaxy platform. 
+
