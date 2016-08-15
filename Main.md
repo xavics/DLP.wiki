@@ -89,7 +89,7 @@ The forms are very similar between them.
 
 # Configuration menu
 
-![Main page with all elements](https://github.com/xavics/DLP/blob/master/wiki_assets/conf_igpanel.png)
+![Main page with all elements](https://github.com/xavics/DLP/blob/master/wiki_assets/config_panel.png)
 
 Configurations:
 
