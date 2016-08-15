@@ -9,4 +9,6 @@ The main aim of the **DLP**(**Drone Logistics Platform**) Project is to be a pla
 
 # What is Liquid Galaxy?
 
+Liquid Galaxy provides an immersive Google Earth experience like never before. Step inside a chamber of monitors arranged in a circle around you, and fly anywhere in the world in seconds. Mountains, buildings, valleys, and even the ocean floor fill your peripheral vision. 
 
+[More information.](https://www.google.com/earth/explore/showcase/liquidgalaxy.html)
