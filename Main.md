@@ -35,7 +35,7 @@ Actions:
 
 # Logistic center menu
 
-Management element of the platform. Here you can View/Create/Update/Delete Logistic Centers, Drop points, Drones. Send packages and view the status of the delivers.
+Management element of the platform. Here you can View/Create/Update/Delete Logistic Centers, Drop points, Drones, send packages and view the status of the delivers.
 
 ![Main view Lc Menu](https://github.com/xavics/DLP/blob/master/wiki_assets/lc_panel.png)
 
@@ -78,8 +78,16 @@ This tab shows the delivers in real time: the actual steps/total steps of a tran
 
 ## Create Logistic Center
 
+![Create Logistic Center](https://github.com/xavics/DLP/blob/master/wiki_assets/lc_panel_create.png)
+
+This is a form to create a new Logistic center.
+
+**Select** button enables the user to click the map and get automatically the latitude/longitude where the click has been done.
+
+The forms are very similar between them.
 
 ## Errors
+
 
 
 # Configuration menu
