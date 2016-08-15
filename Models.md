@@ -3,8 +3,8 @@
 3. [Drop Point](#drop-point)
 4. [Drone](#drone)
 5. [Transport](#transport)
-6. [Defined Style](#defined-style)
-7. [Style Url](#style-url)
+6. [Style Url](#style-url)
+7. [Defined Style](#defined-style)
 8. [Layout](#layout)
 
 # City
@@ -63,4 +63,14 @@ Transport has a status that can be:
 
 Style url is a model that saves the path to the images used to represent the different Models on Liquid Galaxy and Maps.
 
-Style Url is composed by a name, the url of the maps and the url of the earth of the same element. Every element has two links in case that Liquid Galaxy image and Maps image
+Style Url is composed by a name, the url of the maps and the url of the earth of the same element. Every element has two links in case that Liquid Galaxy image and Maps image are different.
+
+# Defined Style
+
+Definde Style is composed by the style url of a droppoint and Logistic Center of the same color. This is used to have a different styles in case that in one city there was more than one Logistic Center.
+
+# Layouts
+
+Layouts is a model that represents layouts in galaxy like logos of project, partner logos...
+
+Layouts is composed by all the information needed to make a KML of Layout and the image path.
