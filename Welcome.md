@@ -16,6 +16,6 @@ The fist option of the welcome page is the select city. It's a dropdown with the
 
 # Add City
 
-If you need to add a new city which is not in the database yet, press the tab Add City and then write the city in the input. This input use the Google places autocomplete to generate the information of the cities. Select the new city and press Add.
+If you need to add a new city which is not in the database yet, press the tab Add City and then write the city in the input. This input uses the Google places autocomplete to generate the information of the cities. Select the new city and press Add.
 
 ![Add city](https://github.com/xavics/DLP/blob/master/wiki_assets/welcom_3.png)
