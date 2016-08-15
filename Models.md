@@ -69,7 +69,7 @@ Style Url is composed by a name, the url of the maps and the url of the earth of
 
 Definde Style is composed by the style url of a droppoint and Logistic Center of the same color. This is used to have a different styles in case that in one city there was more than one Logistic Center.
 
-# Layouts
+# Layout
 
 Layouts is a model that represents layouts in galaxy like logos of project, partner logos...
 
