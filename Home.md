@@ -5,7 +5,13 @@
 
 # What is DLP?
 
-The main aim of the **DLP**(**Drone Logistics Platform**) Project is to be a platform which acts as a logistic distribution platform and the visualization of the information relative with this project in the Liquid Galaxy platform. 
+The main aim of the **DLP**(**Drone Logistics Platform**) Project is to be a platform which acts as a logistic distribution platform and the visualization of the information relative with this project in the Liquid Galaxy platform.
+
+# How it works?
+
+This project uses celery as a task manager to check if a new package arrived to any Logistic center(wharehouse) of the system. Then checks if there is a Drone available to deliver this package and if the weather is good enough to fly with security, the drone will begin the deliver of the package.
+
+This drone will send every second its position to DLP which will use this information to show the position to the Liquid Galaxy Platform. 
 
 # What is Liquid Galaxy?
 
