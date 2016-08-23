@@ -99,6 +99,8 @@ Configurations:
 
 2. Refresh: this option deletes all kml in Liquid Galaxy master(Logos not included), this kml will be refreshed.
 
+3. Override Weather: This checkbox enables/disables the weather restriction of the city, in order to allow demo in bad weather days.
+
 **Weather**
 
 3. Refresh Weather: Weather is updated every 15 minutes, but if you need a manual update you can use this button.
