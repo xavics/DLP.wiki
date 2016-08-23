@@ -71,7 +71,7 @@ Update/Delete an existent drop point.
 
 ### Delivers
 
---photo--
+![Delivers visualization](https://github.com/xavics/DLP/blob/master/wiki_assets/delivers.png)
 
 If there aren't any delivers you won't see anything in this tab.
 This tab shows the delivers in real time: the actual steps/total steps of a transport.
